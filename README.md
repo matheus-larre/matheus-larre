@@ -63,8 +63,10 @@ Desenvolvo software com Python, Java/Spring Boot e C#/.NET, com interesse em bac
 ![Business Process](https://img.shields.io/badge/Business_Process-0A66C2?style=for-the-badge)
 
 #### **Base Acadêmica**
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ---
 
@@ -76,6 +78,17 @@ Desenvolvo software com Python, Java/Spring Boot e C#/.NET, com interesse em bac
 ---
 
 ### 💼 Experiência em Destaque
+
+**Analista Financeiro Pleno — Escritório de advocacia de grande porte (set/2026 – atual)**
+- Atuo na equipe de Faturamento no ciclo completo de receita (order-to-cash): análise de propostas e contratos, definição de fato gerador e tipo de receita, emissão de faturas e notas fiscais (inclusive com câmbio), cobrança e baixa, com ERP (Omie) e Pipefy (Kanban).
+- Faço análises de gross-up e conferência tributária, lido com accruals e participo da auditoria do processo de faturamento.
+- Produzo relatórios e indicadores de inadimplência por cliente, faixa de atraso e centro de custo para a liderança.
+- ⚙️ **Automação do relatório de inadimplência:** substituí um processo manual semanal (tratar o Excel do ERP, atualizar observações título a título e montar tabela dinâmica) por uma ferramenta própria, o **Painel de Inadimplência**, desenvolvida com apoio de IA a partir dos meus requisitos e testes.
+  - Lê o Excel exportado do ERP sem tratamento prévio, reconhece o formato compacto do relatório e agrupa notas rateadas entre departamentos.
+  - Calcula aging por faixa de atraso, concentração por cliente (top 5 e acumulado) e visão por centro de custo.
+  - Reaplica automaticamente as observações de cobrança, com backup e avisos de inconsistência.
+  - Exporta Excel executivo com fórmulas e PDF em A4 paisagem, e gera o texto do e-mail para a liderança com a variação contra a posição anterior.
+  - Funciona 100% local, em um único arquivo HTML (JavaScript puro, sem servidor): os dados não saem do computador.
 
 **Analista Financeiro Pleno — Clínica Multidisciplinar do Autismo (2024–2026)**
 - Estruturei o ciclo de faturamento e recebimento, da recepção à entrada da receita, com cobrança e recurso de glosas (redução de glosas de 18% para menos de 5%).
@@ -107,7 +120,7 @@ Aplicação web para gestão e distribuição de hemocomponentes, desenvolvida e
 
 ---
 
-#### 📊 CND Tracker
+### 📊 CND Tracker
 **Python • Pandas • Excel • Automação de E-mails**
 
 Gestor automatizado de vencimentos de Certidões Negativas de Débitos (CND), criado a partir de uma dor real do setor contábil/financeiro: o risco de perder prazos importantes e comprometer a regularidade fiscal de clientes.
