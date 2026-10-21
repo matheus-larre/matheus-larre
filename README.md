@@ -1,20 +1,18 @@
 # Olá, eu sou Matheus Larré 👋
 
-### Finance & Software Development | ADS @CESAR School | Python • .NET • Data Automation
+### Finance & Software Development | ADS @CESAR School | Python • Java • C# • .NET • Data Automation
 **Unindo experiência em finanças, contabilidade e tecnologia para automatizar processos, estruturar dados e apoiar decisões de negócio.**
 
 ---
 
 ### 💡 Sobre mim
 
-Sou formado em **Ciências Contábeis pela UFPE** e atualmente curso **Análise e Desenvolvimento de Sistemas na CESAR School**. Desde 2022, atuo no setor financeiro, com experiência em faturamento, controladoria, análise de dados, processos fiscais e automação de rotinas.
+Sou formado em Ciências Contábeis pela UFPE e curso Análise e Desenvolvimento de Sistemas na CESAR School. Atuo no setor financeiro desde 2021, com faturamento, cobrança, contas a pagar e a receber, controladoria e automação de rotinas.
 
-Hoje, estou em transição para a área de tecnologia, buscando unir minha vivência em negócios com desenvolvimento de software. Tenho interesse especial por **back-end, automação de processos, dados, APIs e sistemas de gestão**.
+Desenvolvo software com Python, Java/Spring Boot e C#/.NET, com interesse em back-end, APIs, dados e automação de processos. Meu diferencial é entender problemas reais de operação e finanças e transformá-los em soluções técnicas.
 
-Meu diferencial está em entender problemas reais de operação, finanças e processos — e transformá-los em soluções técnicas usando ferramentas como **Python, C#, .NET, SQL e automação com dados**.
-
-* 🌱 Atualmente focado em: **Python, C#, .NET, APIs REST, SQL e boas práticas de desenvolvimento.**
-* 🎯 Objetivo: atuar em projetos que conectem tecnologia, dados e eficiência operacional.
+> 🌱 **Atualmente focado em:** Java/Spring Boot, Python, C#/.NET, APIs REST, SQL, Docker, CI/CD e testes automatizados (TDD/BDD).
+> 🎯 **Objetivo:** atuar em projetos que conectem tecnologia, dados e eficiência operacional.
 
 ---
 
@@ -38,18 +36,26 @@ Meu diferencial está em entender problemas reais de operação, finanças e pro
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Flask](https://img.shields.io/badge/FLASK-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 #### **Dados & Banco de Dados**
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 #### **Ferramentas & Boas Práticas**
 ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![dotenv](https://img.shields.io/badge/.env-ecd53f?style=for-the-badge&logo=dotenv&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUNIT_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Maven](https://img.shields.io/badge/MAVEN-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Jira](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 #### **Business, Finanças & Sistemas**
 ![ERPs](https://img.shields.io/badge/ERPs_Knowledge-blueviolet?style=for-the-badge)
@@ -71,13 +77,35 @@ Meu diferencial está em entender problemas reais de operação, finanças e pro
 
 ### 💼 Experiência em Destaque
 
-* **Analista Financeiro Pleno** na Clínica Multidisciplinar do Autismo.
-* **Gestão de Controladoria:** Foco em DRE, Fluxo de Caixa e Auditoria Interna.
-* **Automação:** Desenvolvimento de scripts para conciliação bancária e tratamento de XMLs de folha de pagamento.
+**Analista Financeiro Pleno — Clínica Multidisciplinar do Autismo (2024–2026)**
+- Estruturei o ciclo de faturamento e recebimento, da recepção à entrada da receita, com cobrança e recurso de glosas (redução de glosas de 18% para menos de 5%).
+- Integrei o sistema da clínica aos dados de faturas e criei uma base consolidada do que foi faturado, glosado, recursado e a cobrar.
+- Produzi relatórios gerenciais de faturamento e perdas; conduzi contas a pagar e a receber, conciliação bancária, auditoria de impostos e revisão da folha de pagamento.
+
+**Assistente Financeiro — Clínica Ninho (2021–2024)**
+- Reestruturei o fluxo de contas a pagar, com aumento estimado de 20% a 25% na produtividade do setor e pagamentos sem atrasos e erros recorrentes.
+- Participei da transição do sistema financeiro (migração de dados de clientes e fornecedores e parametrização do novo sistema).
+- Auditei folha de pagamento e tributos; realizava conciliações bancárias e análises de ticket médio.
 
 ---
 
 ### 💻 Projetos em Destaque
+
+### 🩸 Rota Vital
+**Java 17 • Spring Boot • Spring Data JPA • PostgreSQL • Docker • GitHub Actions • JUnit 5**
+
+Aplicação web para gestão e distribuição de hemocomponentes, desenvolvida em equipe de 7 pessoas no Projeto Integrador da CESAR School.
+
+- **Meu papel:** desenvolvedor back-end e, em dupla, responsável pela containerização.
+- **Back-end:** roteirização com algoritmo de Dijkstra, alocação FEFO com min-heap, índice de estoque por tipo sanguíneo, serviço de indicadores e painel web com grafo em SVG.
+- **Containerização:** Dockerfile multi-stage (Maven roda os testes no build; imagem final só com JRE, sem root) e `compose.yaml` com API e PostgreSQL, volume nomeado, healthcheck e `depends_on`. Um comando sobe tudo, com segredos fora do código (`.env`).
+- **Testes:** mais de 130 testes automatizados no CI: unitários (JUnit 5), de integração com Testcontainers (PostgreSQL real) e cenários de aceitação BDD em Gherkin, parte escrita antes do código (TDD). Contribuí com testes em TDD e BDD.
+- **CI/CD (pipeline da equipe):** GitHub Actions roda os testes em todo Pull Request; a `main` é protegida (merge só com check verde); o deploy no Render só acontece após o CI verde, com health check e rollback.
+- **Documentação:** README do desafio com testes, pipeline e deploy, decisões tomadas e evidências em `doc/`.
+- **Trabalho em equipe:** sprints no Jira, GitHub Issues e Pull Requests.
+- **Repositório:** [projeto_Rota_Vital](https://github.com/matheus-larre/projeto_Rota_Vital) 
+
+---
 
 #### 📊 CND Tracker
 **Python • Pandas • Excel • Automação de E-mails**
@@ -94,28 +122,25 @@ Gestor automatizado de vencimentos de Certidões Negativas de Débitos (CND), cr
 
 ---
 
-#### 🛒 ProductClientHub API
-**C# • .NET • ASP.NET Core • Entity Framework Core • SQLite**
+### 🛒 ProductClientHub API
+**C# • .NET • ASP.NET Core • Entity Framework Core • SQLite • JWT**
 
-API RESTful para gerenciamento de clientes e produtos, desenvolvida em C# com .NET e Entity Framework Core. O projeto trabalha relacionamento entre entidades, onde cada cliente pode possuir múltiplos produtos.
+API RESTful para gerenciamento de clientes e produtos, em C# com .NET e Entity Framework Core, com autenticação JWT e arquitetura em camadas. Cada cliente pode possuir múltiplos produtos.
 
-- **Objetivo:** praticar desenvolvimento backend com API REST, persistência de dados e organização em camadas.
-- **Funcionalidades:** CRUD completo de clientes e produtos.
-- **Arquitetura:** separação entre API, contratos de comunicação/DTOs e exceções customizadas.
-- **Banco de dados:** SQLite com Entity Framework Core.
-- **Documentação:** endpoints testáveis via Swagger UI.
-- **Evoluções previstas:** autenticação JWT, migrations, validações com FluentValidation, paginação e testes unitários.
+- **Objetivo:** praticar desenvolvimento back-end com API REST, persistência de dados e organização em camadas.
+- **Funcionalidades:** CRUD completo de clientes e produtos, autenticação e autorização com JWT Bearer, hash de senhas com BCrypt e paginação nas listagens.
+- **Arquitetura:** separação entre API, contratos/DTOs e exceções customizadas, com tratamento centralizado de exceções e validações com FluentValidation.
+- **Banco de dados:** SQLite com Entity Framework Core e versionamento via Migrations.
+- **Qualidade:** testes unitários com xUnit, Moq e FluentAssertions; endpoints documentados e testáveis via Swagger UI.
 
-**Stack:** C# 12, .NET 8, ASP.NET Core, Entity Framework Core, SQLite, Swagger.
+**Stack:** C# 12, .NET 8, ASP.NET Core, Entity Framework Core, SQLite, JWT, FluentValidation, xUnit, Swagger.
 
 ---
 
-#### 🏥 FluiSaúde
-**Python • Flask • SQLAlchemy • JWT**
+### 🏥 FluiSaúde
+**Python • Flask**
 
-Sistema de gestão hospitalar com foco em eficiência operacional e organização de dados sensíveis na área da saúde.
+Sistema de gerenciamento para Unidades Básicas de Saúde (UBS), desenvolvido em equipe como desafio acadêmico.
 
-- **Tecnologias:** Python, Flask, SQLAlchemy e JWT.
-- **Destaque:** desenvolvimento de API REST com arquitetura MVC, autenticação e controle de acesso.
-- **Contexto:** projeto alinhado ao meu interesse em aplicar tecnologia para resolver problemas reais de gestão, saúde e processos internos.
+- **Meu papel:** back-end, módulo de especialidades (model, controller e rotas em Flask), com PR mesclado no repositório da equipe.
 
