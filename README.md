@@ -110,18 +110,21 @@ Desenvolvo software com Python, Java/Spring Boot e C#/.NET, com interesse em bac
 ### 💻 Projetos em Destaque
 
 ### 🩸 Rota Vital
-**Java 17 • Spring Boot • Spring Data JPA • PostgreSQL • Docker • GitHub Actions • JUnit 5**
+**Java 17 • Spring Boot • PostgreSQL • Docker • GitHub Actions • JUnit 5 • Cucumber**
 
-Aplicação web para gestão e distribuição de hemocomponentes, desenvolvida em equipe de 7 pessoas no Projeto Integrador da CESAR School.
+Aplicação web para gestão e distribuição de hemocomponentes, feita por uma equipe de 7 pessoas no Projeto Integrador da CESAR School. **Concluída em dezembro de 2026.**
 
-- **Meu papel:** desenvolvedor back-end e, em dupla, responsável pela containerização.
-- **Back-end:** roteirização com algoritmo de Dijkstra, alocação FEFO com min-heap, índice de estoque por tipo sanguíneo, serviço de indicadores e painel web com grafo em SVG.
-- **Containerização:** Dockerfile multi-stage (Maven roda os testes no build; imagem final só com JRE, sem root) e `compose.yaml` com API e PostgreSQL, volume nomeado, healthcheck e `depends_on`. Um comando sobe tudo, com segredos fora do código (`.env`).
-- **Testes:** mais de 130 testes automatizados no CI: unitários (JUnit 5), de integração com Testcontainers (PostgreSQL real) e cenários de aceitação BDD em Gherkin, parte escrita antes do código (TDD). Contribuí com testes em TDD e BDD.
-- **CI/CD (pipeline da equipe):** GitHub Actions roda os testes em todo Pull Request; a `main` é protegida (merge só com check verde); o deploy no Render só acontece após o CI verde, com health check e rollback.
-- **Documentação:** README do desafio com testes, pipeline e deploy, decisões tomadas e evidências em `doc/`.
-- **Trabalho em equipe:** sprints no Jira, GitHub Issues e Pull Requests.
-- **Repositório:** [projeto_Rota_Vital](https://github.com/matheus-larre/projeto_Rota_Vital) 
+**O que eu fiz (back-end):**
+- **Algoritmos:** rotas com Dijkstra, alocação por validade (FEFO) com min-heap e índice de estoque por tipo sanguíneo.
+- **Containerização, em dupla:** Dockerfile multi-stage, sem root, e `compose.yaml` com API e PostgreSQL, volume e healthcheck.
+- **Confirmação de entrega:** endpoint e tela, com os testes escritos antes do código (TDD).
+- **Concorrência:** agregador de telemetria com `ConcurrentHashMap` e `LongAdder`. Sem sincronização, o teste com 16 threads perdia até 78% das leituras. Com ela, nenhuma.
+- **Arquitetura:** teste que falha se o domínio depender de Spring, web ou JPA.
+- **Documentação:** análise de complexidade, regras de compatibilidade ABO/Rh e plano de implantação em nuvem.
+
+**O que a equipe entregou:** mais de 450 testes automatizados, CI/CD com GitHub Actions, deploy no Render, login com JWT e organização por contextos (DDD).
+
+**Repositório:** [projeto_Rota_Vital](https://github.com/matheus-larre/projeto_Rota_Vital)
 
 ---
 
