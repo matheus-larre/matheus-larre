@@ -77,7 +77,7 @@ Desenvolvo software com Python, Java/Spring Boot e C#/.NET, com interesse em bac
 
 * **Análise e Desenvolvimento de Sistemas** (BTech) – **CESAR School** (2025 – 2027)
 * **Bacharel em Ciências Contábeis** – **Universidade Federal de Pernambuco (UFPE)** (Concluído em 2024)
-* * **AWS Academy Graduate – Cloud Foundations** – Amazon Web Services (2026)
+* **AWS Academy Graduate – Cloud Foundations** – Amazon Web Services (2026)
 
 ---
 
