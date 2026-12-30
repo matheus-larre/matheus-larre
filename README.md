@@ -79,7 +79,7 @@ Desenvolvo software com Python, Java/Spring Boot e C#/.NET, com interesse em bac
 
 ### 💼 Experiência em Destaque
 
-**Analista Financeiro Pleno — Escritório de advocacia de grande porte (set/2026 – atual)**
+**Analista Financeiro Pleno — Serur Advogados (set/2026 – atual)**
 - Atuo na equipe de Faturamento no ciclo completo de receita (order-to-cash): análise de propostas e contratos, definição de fato gerador e tipo de receita, emissão de faturas e notas fiscais (inclusive com câmbio), cobrança e baixa, com ERP (Omie) e Pipefy (Kanban).
 - Faço análises de gross-up e conferência tributária, lido com accruals e participo da auditoria do processo de faturamento.
 - Produzo relatórios e indicadores de inadimplência por cliente, faixa de atraso e centro de custo para a liderança.
@@ -89,7 +89,8 @@ Desenvolvo software com Python, Java/Spring Boot e C#/.NET, com interesse em bac
   - Reaplica automaticamente as observações de cobrança, com backup e avisos de inconsistência.
   - Exporta Excel executivo com fórmulas e PDF em A4 paisagem, e gera o texto do e-mail para a liderança com a variação contra a posição anterior.
   - Funciona 100% local, em um único arquivo HTML (JavaScript puro, sem servidor): os dados não saem do computador.
-
+- 🤖 **IA aplicada à rotina:** estruturei um assistente de IA generativa com regras, modelos e rotinas próprias para apoiar faturamento, conferências e relatórios, sempre com revisão minha.
+  
 **Analista Financeiro Pleno — Clínica Multidisciplinar do Autismo (2024–2026)**
 - Estruturei o ciclo de faturamento e recebimento, da recepção à entrada da receita, com cobrança e recurso de glosas (redução de glosas de 18% para menos de 5%).
 - Integrei o sistema da clínica aos dados de faturas e criei uma base consolidada do que foi faturado, glosado, recursado e a cobrar.
