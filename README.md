@@ -55,6 +55,9 @@ Desenvolvo software com Python, Java/Spring Boot e C#/.NET, com interesse em bac
 ![GitHub Actions](https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUNIT_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Maven](https://img.shields.io/badge/MAVEN-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Astro](https://img.shields.io/badge/ASTRO-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/TESTCONTAINERS-291A3F?style=for-the-badge&logo=testcontainers&logoColor=white)
 ![Jira](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 #### **Business, Finanças & Sistemas**
@@ -74,6 +77,7 @@ Desenvolvo software com Python, Java/Spring Boot e C#/.NET, com interesse em bac
 
 * **Análise e Desenvolvimento de Sistemas** (BTech) – **CESAR School** (2025 – 2027)
 * **Bacharel em Ciências Contábeis** – **Universidade Federal de Pernambuco (UFPE)** (Concluído em 2024)
+* * **AWS Academy Graduate – Cloud Foundations** – Amazon Web Services (2026)
 
 ---
 
@@ -121,6 +125,19 @@ Aplicação web para gestão e distribuição de hemocomponentes, desenvolvida e
 
 ---
 
+### 📄 Validador Inteligente de Documentos
+**Java 17 • Spring Boot • Tesseract OCR • Google Gemini • PostgreSQL • Docker**
+
+Projeto individual da Residência Tecnológica (Porto Digital · CESAR School), com mentoria da Avanade. Recebe comprovante de residência, RG ou CNH e responde se o documento foi aprovado ou reprovado, com o motivo.
+
+- **Fluxo:** OCR lê a imagem, a IA devolve os dados em JSON e 7 regras em Java, por tipo de documento, decidem o resultado.
+- **Falha segura:** IA fora do ar não reprova ninguém. O documento fica como "não validado".
+- **Entrega:** telas em Thymeleaf, API REST, histórico em PostgreSQL e Docker Compose.
+- **Qualidade:** 93 testes automatizados, com casos de borda de data, CPF e validade.
+- **Repositório:** [validador-documentos](https://github.com/matheus-larre/validador-documentos)
+  
+---
+
 ### 📊 CND Tracker
 **Python • Pandas • Excel • Automação de E-mails**
 
@@ -136,6 +153,17 @@ Gestor automatizado de vencimentos de Certidões Negativas de Débitos (CND), cr
 
 ---
 
+### 🎬 Portfólio Fernando Sidon
+**Astro • TypeScript • Sanity • Vercel**
+
+Site para um editor de vídeo, com um painel em que ele mesmo atualiza os projetos, sem mexer em código.
+
+- **Meu papel:** requisitos, desenvolvimento, publicação e guia de uso para o cliente, com apoio de IA no desenvolvimento.
+- **Falha segura:** se o painel falha na publicação, a versão anterior continua no ar.
+- **Site:** [fernandosidon.vercel.app](https://fernandosidon.vercel.app) · **Código:** [portfolio-fernando-sidon](https://github.com/matheus-larre/portfolio-fernando-sidon)
+
+---
+
 ### 🛒 ProductClientHub API
 **C# • .NET • ASP.NET Core • Entity Framework Core • SQLite • JWT**
 
@@ -147,7 +175,7 @@ API RESTful para gerenciamento de clientes e produtos, em C# com .NET e Entity F
 - **Banco de dados:** SQLite com Entity Framework Core e versionamento via Migrations.
 - **Qualidade:** testes unitários com xUnit, Moq e FluentAssertions; endpoints documentados e testáveis via Swagger UI.
 
-**Stack:** C# 12, .NET 8, ASP.NET Core, Entity Framework Core, SQLite, JWT, FluentValidation, xUnit, Swagger.
+**Stack:** C#, .NET 10, ASP.NET Core, Entity Framework Core, SQLite, JWT, FluentValidation, xUnit, Swagger.
 
 ---
 
